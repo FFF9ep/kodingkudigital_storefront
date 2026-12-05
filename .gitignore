@@ -1,3 +1,6 @@
 /node_modules
+/dist
+.vercel
 .env
-master_prompt_ai_agent_storefront_koding_digital.md
+master_prompt_ai_agent_storefront_kodingku_digital.md
+.env*
